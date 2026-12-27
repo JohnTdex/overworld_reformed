@@ -19,6 +19,8 @@ public class ModCreativeModeTab {
             .displayItems(((itemDisplayParameters, output) -> {
                 output.accept(ModItems.RAW_TITANIUM);
                 output.accept(ModItems.RAW_SILVER);
+                output.accept(ModItems.SILVER_INGOT);
+                output.accept(ModItems.TITANIUM_INGOT);
             }))
             .build());
 
