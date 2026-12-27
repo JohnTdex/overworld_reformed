@@ -1,0 +1,13 @@
+{
+  "itemGroup.overworldreformed": "Example Mod Tab",
+  "block.overworldreformed.example_block": "Example Block",
+  "item.overworldreformed.example_item": "Example Item",
+
+  "overworldreformed.configuration.title": "Overworld Reformed Configs",
+  "overworldreformed.configuration.section.overworldreformed.common.toml": "Overworld Reformed Configs",
+  "overworldreformed.configuration.section.overworldreformed.common.toml.title": "Overworld Reformed Configs",
+  "overworldreformed.configuration.items": "Item List",
+  "overworldreformed.configuration.logDirtBlock": "Log Dirt Block",
+  "overworldreformed.configuration.magicNumberIntroduction": "Magic Number Text",
+  "overworldreformed.configuration.magicNumber": "Magic Number"
+}
