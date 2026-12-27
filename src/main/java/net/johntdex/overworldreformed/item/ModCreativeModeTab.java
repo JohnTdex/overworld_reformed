@@ -13,7 +13,7 @@ import java.util.function.Supplier;
 public class ModCreativeModeTab {
     public static final DeferredRegister<CreativeModeTab> CREATIVE_MODE_TABS = DeferredRegister.create(Registries.CREATIVE_MODE_TAB, OverworldReformed.MODID);
 
-    public static final Supplier<CreativeModeTab> EXO_TAB = CREATIVE_MODE_TABS.register("overworld_reformed", () -> CreativeModeTab.builder()
+    public static final Supplier<CreativeModeTab> OVERWORLD_REFORMED_TAB = CREATIVE_MODE_TABS.register("overworld_reformed", () -> CreativeModeTab.builder()
             .icon(() -> new ItemStack(ModItems.RAW_TITANIUM.get()))
             .title(Component.translatable("creativetab.overworldreformed.overworld_reformed"))
             .displayItems(((itemDisplayParameters, output) -> {
