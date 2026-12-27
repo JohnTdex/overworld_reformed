@@ -1,5 +1,6 @@
 package net.johntdex.overworldreformed;
 
+import net.johntdex.overworldreformed.item.ModCreativeModeTab;
 import net.johntdex.overworldreformed.item.ModItems;
 import org.slf4j.Logger;
 
@@ -49,6 +50,8 @@ public class OverworldReformed {
         NeoForge.EVENT_BUS.register(this);
 
         ModItems.register(modEventBus);
+        ModCreativeModeTab.register(modEventBus);
+
 
         // Register our mod's ModConfigSpec so that FML can create and load the config file for us
         //modContainer.registerConfig(ModConfig.Type.COMMON, Config.SPEC);
